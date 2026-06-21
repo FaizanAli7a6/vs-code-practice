@@ -1,0 +1,2 @@
+print the character of the string one by one from the last after printing each character it sleeps for 500 milisecond and then it prints the next character and so one
+prints all the prime no in the range 50 to 250 after printing each prime number it sleeps for 1000 milliseconds and then proceed to print the next prime number ans so on
